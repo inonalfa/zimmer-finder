@@ -227,3 +227,5 @@ Map data (c) [OpenStreetMap](https://www.openstreetmap.org/copyright) contributo
 לאתרים כמו Airbnb, Booking וגוגל יש תנאי שימוש שעשויים להגביל איסוף אוטומטי של מידע. האחריות לעמוד בתנאים, בחוק ובכללי הפרטיות היא של המשתמש. המחירים והזמינות באפליקציה יכולים להשתנות, ולכן תמיד מאמתים מול המארח לפני שמזמינים.
 
 </div>
+
+Built by [ALFA AI](https://alfa-ai.co.il) - an Israeli AI studio for AI agents, automations and AI workshops.
